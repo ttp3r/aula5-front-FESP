@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa de supermercado</title>
+</head>
+<body>
+    <!-- TÍTULO DO SISTEMA -->
+    <h1>Caixa de supermercado</h1><br>
+
+    <!-- Campo para o código do produto -->
+     <label>Código</label><br>
+     <input type="number" id="codigoproduto"><br><br>
+
+    <!-- Campo para a quantidade do produto  -->
+     <label>Quantidade:</label><br>
+     <input type="number" id="quantidade"><br><br>
+
+     <!-- Botão que chama a função JS para adicionar -->
+      <button onclick="adicionarproduto()">Adicionar produto</button>
+      <hr>
+
+      <!-- Lista dos itens adicionados -->
+       <h2>Itens da compra</h2>
+       <ul id="listaprodutos"></ul>
+
+       <!-- Botão para encerrar a compra -->
+        <button onclick="encerrarcompra()">Encerrar compra</button>
+        <hr>
+
+        <!-- Área onde aparecerão as informações do pagamento -->
+         <div id="areapagamento"></div>
+
+         <!-- Importação do arquivo JS -->
+          <script src="caixa.js"></script>
+
+</body>
+</html>
